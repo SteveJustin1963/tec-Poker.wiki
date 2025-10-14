@@ -1,0 +1,1 @@
+-https://www.mycomicshop.com/search?TID=19325157
